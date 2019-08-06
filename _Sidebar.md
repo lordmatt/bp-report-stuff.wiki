@@ -1,0 +1,1 @@
+**Report stuff** aims to cover all the needs of the community for collective moderation.
