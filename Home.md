@@ -17,5 +17,6 @@ Report stuff as a programming project can be divided into a few parts which form
 * [[JQuery UI]]
 * [[Admin stuff]]
 * [[Permissions and rights]]
+* [[Database planning]]
 * [[Housekeeping]] and other plugin stuff.
 * [[The project wiki]]
