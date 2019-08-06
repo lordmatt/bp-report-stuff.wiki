@@ -1,0 +1,1 @@
+For hints and ideas on integrating with Buddy Press, see the [Skeleton Component](https://github.com/lordmatt/buddypress-skeleton-component).
