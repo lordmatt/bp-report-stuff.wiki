@@ -20,3 +20,4 @@ Report stuff as a programming project can be divided into a few parts which form
 * [[Database planning]]
 * [[Housekeeping]] and other plugin stuff.
 * [[The project wiki]]
+* [[Hooks and filters]]
