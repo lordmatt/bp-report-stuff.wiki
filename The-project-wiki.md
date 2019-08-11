@@ -1,0 +1,1 @@
+The wiki is both where we plan the project and where we document it. Be bold in making changes - we can always roll back in the event that the changes don't work out.
