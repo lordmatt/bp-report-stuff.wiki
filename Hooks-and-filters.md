@@ -3,6 +3,9 @@
 ### bp_report_stuff_reasons
 Offers an array of reasons for reporting. Use for adding or removing reasons.
 
+### bp_report_stuff_user_meta_warning
+The array passed by this filter is the warning about to be added to user_meta.
+
 ## Hooks
 
 ### bp_report_stuff_form_footer
